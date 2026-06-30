@@ -1,0 +1,17 @@
+{
+  "name": "coldvibe-pos-backend",
+  "version": "1.0.0",
+  "description": "Cloud sync backend for Cold Vibe POS - receives products and sales pushed from the Android app and lets multiple devices pull the same data.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "pg": "^8.11.5",
+    "dotenv": "^16.4.5"
+  }
+}
